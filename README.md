@@ -1,5 +1,7 @@
 # Tree Architect (treeLover_fa)
 
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template?template=https://github.com/LITAjm/treeLover_fa)
+
 A visual folder-structure builder with a Fallout/CRT terminal aesthetic. Build directory trees in your browser (or in a terminal UI), then export them as an ASCII tree, `mkdir`/`touch` commands, JSON, or a bash reorganization script. An optional AI assistant can modify trees from natural-language prompts.
 
 Two independent UIs ship in this repo:
@@ -82,6 +84,23 @@ Without a key, these return a clear "not configured" error and the UI simply dis
 | `cd tui && go test ./...` | Run TUI tests |
 
 **Runtime:** Bun for the web app, Go for the TUI.
+
+---
+
+## Deploy
+
+### Railway (one click)
+
+[![Deploy on Railway](https://railway.com/button.svg)](https://railway.com/new/template?template=https://github.com/LITAjm/treeLover_fa)
+
+Uses the included `Dockerfile` and `railway.json`. Optionally set `DEEPSEEK_API_KEY` in the service variables to enable the AI features.
+
+### Docker
+
+```bash
+docker build -t treelover .
+docker run -p 3000:3000 -e DEEPSEEK_API_KEY=sk-... treelover
+```
 
 ---
 
